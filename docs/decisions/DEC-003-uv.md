@@ -1,6 +1,6 @@
 # DEC-003 — Adoção do uv como gerenciador de dependências
 
-**Status:** Proposta
+**Status:** Aceita
 
 ### Contexto
 

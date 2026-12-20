@@ -53,9 +53,9 @@ Esta seção funciona como índice geral das decisões documentadas, permitindo 
 
 | ID | Decisão | Status | Arquivo |
 |---|---|---|---|
-| DEC-001 | Linguagem de programação | Proposta | [DEC-001-linguagem.md](DEC-001-linguagem.md) |
-| DEC-002 | Arquitetura e organização | Proposta | [DEC-002-arquitetura.md](DEC-002-arquitetura.md) |
-| DEC-003 | Adoção do uv como gerenciador de dependências | Proposta | [DEC-003-uv.md](DEC-003-uv.md)
+| DEC-001 | Linguagem de programação | Aceita | [DEC-001-linguagem.md](DEC-001-linguagem.md) |
+| DEC-002 | Arquitetura e organização | Aceita | [DEC-002-arquitetura.md](DEC-002-arquitetura.md) |
+| DEC-003 | Adoção do uv como gerenciador de dependências | Aceita | [DEC-003-uv.md](DEC-003-uv.md)
 
 ### Definição dos status
 

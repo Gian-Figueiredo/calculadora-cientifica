@@ -1,6 +1,6 @@
 # DEC-002 — Arquitetura e organização
 
-**Status:** Proposta
+**Status:** Aceita
 
 ### Contexto
 
