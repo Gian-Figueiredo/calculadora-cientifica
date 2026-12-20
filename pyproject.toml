@@ -1,0 +1,46 @@
+[project]
+name = "calculadora-cientifica"
+version = "0.1.0"
+description = "Calculadora científica capaz de interpretar e avaliar expressões matemáticas completas, respeitando as regras de precedência e associatividade."
+readme = "README.md"
+authors = [
+    { name = "Gian-Fedora", email = "gian78367@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+calculadora-cientifica = "calculadora_cientifica.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",    # Erros de estilo (pycodestyle)
+    "F",    # Erros comuns (Pyflakes)
+    "I",    # Organização de imports
+    "B",    # Possíveis bugs (flake8-bugbear)
+    "UP",   # Modernização de sintaxe Python
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
