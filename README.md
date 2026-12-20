@@ -41,7 +41,7 @@ O interpretador considera:
 
 Os detalhes sobre a visão, o escopo, as regras de negócio e os requisitos funcionais e não funcionais estão disponíveis em:
 
-- [VISION.md](VISION.md) — Documento de visão e especificação do projeto.
+- [VISION.md](/docs/VISION.md) — Documento de visão e especificação do projeto.
 
 ## Tecnologias utilizadas
 
